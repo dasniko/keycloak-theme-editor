@@ -1,0 +1,8 @@
+services:
+  app:
+    container_name: keycloak-theme-editor
+    image: keycloak-theme-editor
+    build: .
+    command: ['--', '--host']
+    ports:
+      - '5173:5173'
